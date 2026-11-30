@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Ilustrasi Perjanjian Renville di atas kapal USS Renville Januari 1948">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F0D0B"/>
+      <stop offset="100%" stop-color="#2D1E18"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#g3)"/>
+  <rect x="36" y="36" width="828" height="528" fill="none" stroke="#6D4C41" stroke-width="1.5"/>
+  <!-- Naval ship silhouette USS Renville -->
+  <polygon points="140,390 760,390 705,465 185,465" fill="#1A1613" stroke="#F5B700" stroke-width="2"/>
+  <rect x="320" y="290" width="220" height="100" fill="#2A1D18" stroke="#6D4C41" stroke-width="2"/>
+  <rect x="380" y="235" width="95" height="55" fill="#3E2723" stroke="#F5B700" stroke-width="1.5"/>
+  <line x1="428" y1="165" x2="428" y2="235" stroke="#F5B700" stroke-width="3"/>
+  <line x1="395" y1="190" x2="460" y2="190" stroke="#F5B700" stroke-width="2"/>
+  <!-- Waves -->
+  <path d="M90,480 Q180,462 270,480 T450,480 T630,480 T810,480" fill="none" stroke="#6D4C41" stroke-width="2.5"/>
+  <path d="M110,506 Q200,488 290,506 T470,506 T650,506 T790,506" fill="none" stroke="#F5B700" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="450" y="106" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="30" font-weight="bold">PERJANJIAN RENVILLE</text>
+  <text x="450" y="142" text-anchor="middle" fill="#F5F0E6" font-family="Georgia, serif" font-size="18">Teluk Jakarta • 17 Januari 1948</text>
+</svg>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Halaman kontak profil Zharif Asyam Ghani dari Semarang, Jawa Tengah, dan formulir kontak untuk masukan mengenai website edukasi sejarah Indonesia Diplomasi dan Revolusi Fisik.">
+  <title>Kontak — Diplomasi dan Revolusi Fisik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langsung ke isi utama</a>
+
+  <header class="site-topbar">
+    <div class="container site-topbar__inner">
+      <a class="site-brand" href="index.html">
+        <span class="site-brand__mark" aria-hidden="true"></span>
+        <span>Diplomasi dan Revolusi Fisik</span>
+      </a>
+      <span class="site-topbar__meta">Hubungi Kami</span>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <img
+        class="page-hero__bg"
+        src="assets/images/alan2.jpg"
+        alt="Foto profil Zharif Asyam Ghani"
+        width="320"
+        height="320"
+        fetchpriority="high"
+      >
+      <div class="page-hero__overlay" aria-hidden="true"></div>
+      <div class="container page-hero__content">
+        <span class="section-kicker">Berbagi Masukan &amp; Pertanyaan</span>
+        <h1>Kontak Pembuat Website</h1>
+        <p class="page-hero__lead">
+          Hubungi Zharif Asyam Ghani dari Semarang, Jawa Tengah untuk masukan, pertanyaan, atau diskusi mengenai materi sejarah diplomasi dan revolusi fisik Indonesia.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <!-- Profil Pembuat -->
+        <article class="card reveal">
+          <div class="profile-card">
+            <img
+              class="profile-card__avatar"
+              src="assets/images/alan2.jpg"
+              alt="Foto profil Zharif Asyam Ghani"
+              width="320"
+              height="320"
+              loading="lazy"
+            >
+            <div>
+              <h3>Zharif Asyam Ghani</h3>
+              <div class="profile-card__meta">
+                <span><strong>Lokasi:</strong> Ungaran, Semarang, Jawa Tengah</span>
+                <span><strong>Institusi:</strong> Pelajar SMA</span>
+              </div>
+              <p class="profile-card__desc">
+                Pembuat website edukasi sejarah Indonesia "Diplomasi dan Revolusi Fisik". Website ini disusun untuk membantu siswa-siswi SMA serta guru memahami perjuangan diplomasi dan revolusi fisik dalam mempertahankan kemerdekaan Indonesia (1945–1949).
+              </p>
+            </div>
+          </div>
+          <div class="profile-card__meta" style="margin-top:16px;color:var(--text-secondary);font-size:0.9rem;">
+            <p style="margin:0;">Tahun pembuatan: 2026</p>
+            <p style="margin:0;">Media pembelajaran tanpa fitur login, database, atau e-commerce.</p>
+          </div>
+        </article>
+
+        <!-- Formulir Kontak -->
+        <article class="card contact-form reveal">
+          <span class="card__tag">Formulir Kontak</span>
+          <h2>Kirim Pesan</h2>
+          <p style="color:var(--text-secondary);margin-bottom:20px;">
+            Isi formulir di bawah ini. Semua bidang wajib diisi.
+          </p>
+
+          <div id="form-status" class="form-status"></div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Nama Lengkap <span style="color:var(--error-red);">*</span></label>
+              <input
+                type="text"
+                id="contact-name"
+                class="form-control"
+                placeholder="Masukkan nama lengkap Anda"
+                aria-describedby="error-name"
+                aria-required="true"
+              >
+              <span id="error-name" class="field-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Alamat Email <span style="color:var(--error-red);">*</span></label>
+              <input
+                type="email"
+                id="contact-email"
+                class="form-control"
+                placeholder="nama@sekolah.sch.id"
+                aria-describedby="error-email"
+                aria-required="true"
+              >
+              <span id="error-email" class="field-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-subject">Subjek <span style="color:var(--error-red);">*</span></label>
+              <input
+                type="text"
+                id="contact-subject"
+                class="form-control"
+                placeholder="Misalnya: Pertanyaan tentang Bandung Lautan Api"
+                aria-describedby="error-subject"
+                aria-required="true"
+              >
+              <span id="error-subject" class="field-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Pesan <span style="color:var(--error-red);">*</span></label>
+              <textarea
+                id="contact-message"
+                class="form-control"
+                placeholder="Tulis pertanyaan, saran, atau masukan materi..."
+                aria-describedby="error-message"
+                aria-required="true"
+              ></textarea>
+              <span id="error-message" class="field-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Kirim Pesan</button>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="site-footer__brand">Diplomasi dan Revolusi Fisik</p>
+        <p class="site-footer__meta">Disusun oleh Zharif Asyam Ghani • Semarang, Jawa Tengah • 2026</p>
+      </div>
+      <p class="site-footer__meta">Media Pembelajaran Sejarah Indonesia untuk Siswa SMA dan Guru</p>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Navigasi utama">
+    <ul class="bottom-nav__list">
+      <li class="bottom-nav__item">
+        <a class="bottom-nav__link" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>
+          <span>Beranda</span>
+        </a>
+      </li>
+      <li class="bottom-nav__item">
+        <a class="bottom-nav__link" href="diplomasi.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Diplomasi</span>
+        </a>
+      </li>
+      <li class="bottom-nav__item">
+        <a class="bottom-nav__link" href="revolusi-fisik.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z"/></svg>
+          <span>Revolusi Fisik</span>
+        </a>
+      </li>
+      <li class="bottom-nav__item">
+        <a class="bottom-nav__link" href="galeri.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 20"/></svg>
+          <span>Galeri</span>
+        </a>
+      </li>
+      <li class="bottom-nav__item">
+        <a class="bottom-nav__link" href="kontak.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <span>Kontak</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Ilustrasi Konferensi Meja Bundar di Den Haag 1949">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F0D0B"/>
+      <stop offset="100%" stop-color="#3E2723"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#g4)"/>
+  <rect x="36" y="36" width="828" height="528" fill="none" stroke="#6D4C41" stroke-width="1.5"/>
+  <!-- Round table top-down architectural diagram -->
+  <circle cx="450" cy="340" r="145" fill="#1A1613" stroke="#F5B700" stroke-width="3"/>
+  <circle cx="450" cy="340" r="95" fill="none" stroke="#6D4C41" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Seats around table -->
+  <circle cx="450" cy="170" r="16" fill="#F5B700"/>
+  <circle cx="595" cy="245" r="16" fill="#6D4C41" stroke="#F5B700"/>
+  <circle cx="595" cy="435" r="16" fill="#6D4C41" stroke="#F5B700"/>
+  <circle cx="450" cy="510" r="16" fill="#F5B700"/>
+  <circle cx="305" cy="435" r="16" fill="#6D4C41" stroke="#F5B700"/>
+  <circle cx="305" cy="245" r="16" fill="#6D4C41" stroke="#F5B700"/>
+  <text x="450" y="334" text-anchor="middle" fill="#F5F0E6" font-family="Georgia, serif" font-size="22" font-weight="bold">KMB</text>
+  <text x="450" y="362" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="16">Den Haag 1949</text>
+  <text x="450" y="96" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="28" font-weight="bold">KONFERENSI MEJA BUNDAR</text>
+  <text x="450" y="132" text-anchor="middle" fill="#C7BEB3" font-family="sans-serif" font-size="17">Menuju Pengakuan Kedaulatan 27 Desember 1949</text>
+</svg>

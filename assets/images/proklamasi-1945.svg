@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Ilustrasi Proklamasi Kemerdekaan Indonesia 17 Agustus 1945">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F0D0B"/>
+      <stop offset="100%" stop-color="#3E2723"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#g1)"/>
+  <rect x="36" y="36" width="828" height="528" fill="none" stroke="#6D4C41" stroke-width="1.5"/>
+  <!-- Indonesian flag accent subtle -->
+  <rect x="110" y="95" width="180" height="54" fill="#9E2A2B" opacity="0.88"/>
+  <rect x="110" y="149" width="180" height="54" fill="#F5F0E6" opacity="0.92"/>
+  <rect x="104" y="90" width="6" height="390" fill="#F5B700"/>
+  <!-- Proclamation manuscript -->
+  <rect x="350" y="110" width="430" height="360" rx="6" fill="#1A1613" stroke="#F5B700" stroke-width="2"/>
+  <text x="565" y="170" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="28" letter-spacing="4" font-weight="bold">PROKLAMASI</text>
+  <line x1="410" y1="196" x2="720" y2="196" stroke="#6D4C41" stroke-width="2"/>
+  <line x1="400" y1="234" x2="730" y2="234" stroke="#F5F0E6" stroke-opacity="0.7" stroke-width="3"/>
+  <line x1="400" y1="264" x2="710" y2="264" stroke="#F5F0E6" stroke-opacity="0.55" stroke-width="3"/>
+  <line x1="400" y1="294" x2="685" y2="294" stroke="#F5F0E6" stroke-opacity="0.55" stroke-width="3"/>
+  <line x1="400" y1="324" x2="660" y2="324" stroke="#F5F0E6" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="565" y="395" text-anchor="middle" fill="#C7BEB3" font-family="Georgia, serif" font-size="18">Jakarta, 17 Agustus 1945</text>
+  <text x="565" y="428" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="16">Atas Nama Bangsa Indonesia — Soekarno-Hatta</text>
+  <!-- Vintage microphone -->
+  <g transform="translate(215, 290)">
+    <rect x="-18" y="0" width="36" height="58" rx="18" fill="#2A1D18" stroke="#F5B700" stroke-width="2"/>
+    <line x1="-10" y1="16" x2="10" y2="16" stroke="#F5B700" stroke-width="1.5"/>
+    <line x1="-10" y1="28" x2="10" y2="28" stroke="#F5B700" stroke-width="1.5"/>
+    <line x1="-10" y1="40" x2="10" y2="40" stroke="#F5B700" stroke-width="1.5"/>
+    <rect x="-4" y="58" width="8" height="120" fill="#6D4C41"/>
+    <rect x="-36" y="178" width="72" height="12" rx="4" fill="#3E2723" stroke="#F5B700"/>
+  </g>
+</svg>

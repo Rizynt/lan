@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Ilustrasi Perundingan Linggarjati 1946-1947">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120E0B"/>
+      <stop offset="100%" stop-color="#3E2723"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#g2)"/>
+  <rect x="36" y="36" width="828" height="528" fill="none" stroke="#6D4C41" stroke-width="1.5"/>
+  <!-- Mountain silhouette (Ciremai / Linggarjati Kuningan) -->
+  <polygon points="80,450 280,210 470,450" fill="#241914" stroke="#6D4C41" stroke-width="1.5"/>
+  <polygon points="340,450 570,185 820,450" fill="#1B1410" stroke="#6D4C41" stroke-width="1.5"/>
+  <!-- Negotiation table & document -->
+  <rect x="190" y="330" width="520" height="120" rx="8" fill="#1A1613" stroke="#F5B700" stroke-width="2"/>
+  <rect x="355" y="295" width="190" height="115" rx="4" fill="#291E18" stroke="#FFD54F" stroke-width="1.5"/>
+  <line x1="382" y1="330" x2="518" y2="330" stroke="#F5B700" stroke-width="2.5"/>
+  <line x1="382" y1="354" x2="508" y2="354" stroke="#C7BEB3" stroke-opacity="0.6" stroke-width="2"/>
+  <line x1="382" y1="376" x2="495" y2="376" stroke="#C7BEB3" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="450" y="120" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="30" font-weight="bold">PERUNDINGAN LINGGARJATI</text>
+  <text x="450" y="158" text-anchor="middle" fill="#F5F0E6" font-family="Georgia, serif" font-size="18">Kuningan, Jawa Barat • November 1946 – Maret 1947</text>
+  <text x="450" y="512" text-anchor="middle" fill="#C7BEB3" font-family="sans-serif" font-size="16">Pengakuan De Facto RI atas Jawa, Sumatra, dan Madura</text>
+</svg>

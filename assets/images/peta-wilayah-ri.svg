@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Peta skematis perbandingan wilayah Republik Indonesia pada Perundingan Linggarjati, Renville, dan Pengakuan Kedaulatan 1949">
+  <defs>
+    <linearGradient id="g7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F0D0B"/>
+      <stop offset="100%" stop-color="#241914"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#g7)"/>
+  <rect x="36" y="36" width="828" height="528" fill="none" stroke="#6D4C41" stroke-width="1.5"/>
+  <text x="450" y="90" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="26" font-weight="bold">PERUBAHAN WILAYAH RI (1946–1949)</text>
+  <!-- Panel 1: Linggarjati -->
+  <g transform="translate(72, 130)">
+    <rect width="236" height="360" rx="8" fill="#1A1613" stroke="#6D4C41" stroke-width="1.5"/>
+    <text x="118" y="38" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="18" font-weight="bold">1. Linggarjati (1947)</text>
+    <!-- Stylized Sumatra, Java, Madura -->
+    <polygon points="36,110 78,132 104,205 74,218 32,145" fill="#F5B700" fill-opacity="0.8"/>
+    <polygon points="108,225 198,236 198,258 106,246" fill="#F5B700" fill-opacity="0.8"/>
+    <rect x="172" y="214" width="28" height="10" rx="4" fill="#FFD54F"/>
+    <text x="118" y="302" text-anchor="middle" fill="#F5F0E6" font-family="sans-serif" font-size="14">Jawa, Sumatra,</text>
+    <text x="118" y="324" text-anchor="middle" fill="#F5F0E6" font-family="sans-serif" font-size="14">dan Madura</text>
+  </g>
+  <!-- Panel 2: Renville -->
+  <g transform="translate(332, 130)">
+    <rect width="236" height="360" rx="8" fill="#1A1613" stroke="#6D4C41" stroke-width="1.5"/>
+    <text x="118" y="38" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="18" font-weight="bold">2. Renville (1948)</text>
+    <polygon points="36,110 78,132 104,205 74,218 32,145" fill="#3E2723" stroke="#6D4C41"/>
+    <polygon points="46,130 74,148 82,188 58,195" fill="#F5B700" fill-opacity="0.75"/>
+    <polygon points="108,225 198,236 198,258 106,246" fill="#3E2723" stroke="#6D4C41"/>
+    <polygon points="136,230 174,234 174,252 136,248" fill="#F5B700" fill-opacity="0.75"/>
+    <line x1="136" y1="215" x2="136" y2="265" stroke="#FFD54F" stroke-width="2" stroke-dasharray="4 3"/>
+    <line x1="174" y1="215" x2="174" y2="265" stroke="#FFD54F" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="118" y="302" text-anchor="middle" fill="#F5F0E6" font-family="sans-serif" font-size="14">Dibatasi Garis</text>
+    <text x="118" y="324" text-anchor="middle" fill="#C7BEB3" font-family="sans-serif" font-size="14">Van Mook (wilayah sempit)</text>
+  </g>
+  <!-- Panel 3: Kedaulatan 1949 -->
+  <g transform="translate(592, 130)">
+    <rect width="236" height="360" rx="8" fill="#1A1613" stroke="#F5B700" stroke-width="1.8"/>
+    <text x="118" y="38" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="18" font-weight="bold">3. KMB / RIS (1949)</text>
+    <!-- Archipelago stylized -->
+    <polygon points="24,120 56,140 76,195 54,205 22,146" fill="#F5B700"/>
+    <polygon points="78,210 144,220 144,235 78,226" fill="#F5B700"/>
+    <polygon points="88,136 132,126 144,174 100,180" fill="#F5B700"/>
+    <polygon points="154,142 184,138 176,194 156,188" fill="#F5B700"/>
+    <polygon points="192,164 218,162 214,210 190,198" fill="#3E2723" stroke="#F5B700" stroke-dasharray="3 3"/>
+    <text x="118" y="302" text-anchor="middle" fill="#F5F0E6" font-family="sans-serif" font-size="14">Seluruh eks Hindia Belanda</text>
+    <text x="118" y="324" text-anchor="middle" fill="#C7BEB3" font-family="sans-serif" font-size="14">(Irian Barat ditunda 1 thn)</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Ilustrasi peristiwa Bandung Lautan Api 24 Maret 1946">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F0D0B"/>
+      <stop offset="55%" stop-color="#3E2723"/>
+      <stop offset="100%" stop-color="#C96A00"/>
+    </linearGradient>
+    <radialGradient id="fire" cx="50%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#FFD54F" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#F5B700" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0F0D0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#g5)"/>
+  <rect width="900" height="600" fill="url(#fire)"/>
+  <rect x="36" y="36" width="828" height="528" fill="none" stroke="#6D4C41" stroke-width="1.5"/>
+  <!-- Stylized flames -->
+  <path d="M180,460 Q210,330 250,390 Q290,260 335,380 Q385,220 445,355 Q500,210 555,365 Q610,275 650,395 Q690,320 730,460 Z" fill="#F5B700" fill-opacity="0.26"/>
+  <path d="M235,460 Q275,345 315,405 Q370,295 425,390 Q485,260 535,395 Q585,315 645,460 Z" fill="#FFD54F" fill-opacity="0.32"/>
+  <!-- Bandung skyline silhouette -->
+  <path d="M70,480 L70,415 L125,415 L125,365 L195,365 L195,405 L265,405 L265,338 L345,338 L345,395 L410,395 L410,315 L495,315 L495,390 L570,390 L570,350 L645,350 L645,410 L725,410 L725,375 L790,375 L790,480 Z" fill="#0F0D0B"/>
+  <rect x="70" y="480" width="760" height="38" fill="#1A1613"/>
+  <text x="450" y="106" text-anchor="middle" fill="#FFD54F" font-family="Georgia, serif" font-size="30" font-weight="bold">BANDUNG LAUTAN API</text>
+  <text x="450" y="144" text-anchor="middle" fill="#F5F0E6" font-family="Georgia, serif" font-size="18">24 Maret 1946 • Strategi Bumi Hangus Bandung Selatan</text>
+</svg>

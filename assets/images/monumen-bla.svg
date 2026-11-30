@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Ilustrasi Monumen Bandung Lautan Api di Tegallega Bandung">
+  <defs>
+    <linearGradient id="g8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F0D0B"/>
+      <stop offset="100%" stop-color="#3E2723"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#g8)"/>
+  <rect x="36" y="36" width="828" height="528" fill="none" stroke="#6D4C41" stroke-width="1.5"/>
+  <!-- Monument pillars and top flame -->
+  <polygon points="415,470 434,205 466,205 485,470" fill="#1A1613" stroke="#F5B700" stroke-width="2.5"/>
+  <polygon points="434,205 450,152 466,205" fill="#F5B700"/>
+  <path d="M450,136 C432,110 446,82 450,68 C454,82 468,110 450,136 Z" fill="#FFD54F"/>
+  <!-- Supporting triangular wings -->
+  <polygon points="340,470 415,310 415,470" fill="#2A1D18" stroke="#6D4C41" stroke-width="2"/>
+  <polygon points="560,470 485,310 485,470" fill="#2A1D18" stroke="#6D4C41" stroke-width="2"/>
+  <!-- Pedestal -->
+  <rect x="275" y="470" width="350" height="22" fill="#3E2723" stroke="#F5B700" stroke-width="1.5"/>
+  <rect x="220" y="492" width="460" height="26" fill="#1A1613" stroke="#6D4C41" stroke-width="1.5"/>
+  <text x="450" y="544" text-anchor="middle" fill="#F5B700" font-family="Georgia, serif" font-size="22" font-weight="bold">MONUMEN BANDUNG LAUTAN API • TEGALLEGA</text>
+</svg>
